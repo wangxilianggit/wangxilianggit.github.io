@@ -2,6 +2,7 @@
 layout: default
 title: Pi Agent 技术完整链路
 permalink: /docs/Pi/
+nav_order: 2
 ---
 
 # Pi Agent 技术完整链路

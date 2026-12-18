@@ -1,4 +1,13 @@
 title: AI 笔记
 description: AI 学习与实践记录
 markdown: kramdown
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+search_enabled: true
+color_scheme: light
+url: https://wangxilianggit.github.io
+aux_links:
+  GitHub 仓库: https://github.com/wangxilianggit/wangxilianggit.github.io
+aux_links_new_tab: true
 
