@@ -1,13 +1,15 @@
 ---
-title: PiAgent 技术文档
+layout: default
+title: 首页
 permalink: /
 ---
+# AI 笔记
+记录 AI 学习、工具使用与实践中的思考。
 
-# PiAgent 技术文档
+## 笔记目录
+### AI Agent
+- [Pi Agent 技术完整链路]({{ "/docs/Pi/" | relative_url }})：从用户输入到模型调用、工具循环和上下文管理的完整流程。
 
-欢迎查看 PiAgent 技术资料。
-
-## 文档目录
-
-- [PiAgent 技术完整链路]({{ '/docs/Pi/' | relative_url }})
+## 开始记录
+在仓库中新增 Markdown 文件，再将链接添加到本页和侧边栏。详细步骤见 [写笔记指南]({{ "/guide/" | relative_url }})。
 

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Pi Agent 技术完整链路
+permalink: /docs/Pi/
+---
+
 # Pi Agent 技术完整链路
 
 本文整理 Pi agent 从用户输入到最终输出的完整工作流，包括启动、资源加载、会话管理、上下文构建、模型调用、工具循环、压缩、队列和 context-mode 的作用。
